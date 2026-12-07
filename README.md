@@ -2,6 +2,12 @@
 
 A PostgreSQL project in two parts: I designed a relational database for an airline booking platform, then used SQL on the course dataset to find that a dashboard's 50% failure rate was really 6%, trace the failures to specific flights, and measure whether the platform improved over 2023.
 
+## Video Presentation
+
+**[▶ Watch the presentation on Loom (4:20)](https://www.loom.com/share/d87175352e33469199ecd28c610b7622)**
+
+The video covers the business question, three representative queries (the NULL filter from Unit 3 and two Unit 6 window-function queries), the findings and recommendations, and the main challenge and limitation.
+
 ## The Domain
 
 The platform sells seats on scheduled flights. Passengers book a flight, pay a fare, and each booking ends one of three ways: **confirmed**, **cancelled** (with a reason: passenger no-show, passenger cancellation, flight cancelled by the airline, or failed payment), or **disputed**. Cancelled fares are refunded to $0. Flights route through airports, and each flight has a seat capacity and an active/inactive status.
@@ -167,12 +173,6 @@ The full argument, with the query behind every number, is in the [closing memo](
 
   It requires a reason on every cancelled booking and forbids one on any other booking. It passes on all 200 current bookings.
 - **Check-in reminder logs:** if the team runs the recommended reminders, a record of who received one would allow a before-and-after comparison instead of an inference.
-
-## Video Presentation
-
-**[▶ Watch the presentation on Loom (4:20)](https://www.loom.com/share/d87175352e33469199ecd28c610b7622)**
-
-The video covers the business question, three representative queries (the NULL filter from Unit 3 and two Unit 6 window-function queries), the findings and recommendations, and the main challenge and limitation.
 
 ## How to Run It
 
